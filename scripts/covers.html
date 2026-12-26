@@ -1,0 +1,19 @@
+<!-- The game covers. Open with ?shot=<image>&name=<title>&tag=<text>&colour=<css colour> and take a picture of #cover. -->
+<!doctype html><meta charset="utf-8">
+<style>
+@font-face{font-family:Lilita;src:url(fonts/lilita.woff2)}
+body{margin:0;background:transparent;font-family:Lilita}
+#cover{width:900px;height:680px;position:relative}
+.box{position:absolute;left:12px;top:12px;width:836px;height:618px;border:9px solid #1b1035;border-radius:34px;background:var(--c);
+box-shadow:4px 4px 0 #1b1035,8px 8px 0 #1b1035,12px 12px 0 #1b1035,16px 16px 0 #1b1035,20px 20px 0 #1b1035}
+.shot{position:absolute;inset:26px 26px 112px;border:7px solid #1b1035;border-radius:18px;background:center top/cover}
+h1{position:absolute;left:30px;bottom:16px;margin:0;font-weight:400;font-size:66px;line-height:1.1;color:#fff;-webkit-text-stroke:15px #1b1035;paint-order:stroke;text-shadow:0 6px 0 #1b1035}
+b{position:absolute;right:-6px;top:-4px;padding:10px 24px;font-weight:400;font-size:40px;color:#1b1035;background:#ffd23f;border:8px solid #1b1035;border-radius:18px;transform:rotate(4deg)}
+b:empty{display:none}
+</style>
+<div id="cover"><div class="box"><div class="shot"></div><h1></h1><b></b></div></div>
+<script>
+const q = new URLSearchParams(location.search), $ = s => document.querySelector(s)
+$('.box').style.setProperty('--c', q.get('colour')); $('.shot').style.backgroundImage = `url("${q.get('shot')}")`
+$('h1').textContent = q.get('name'); $('b').textContent = q.get('tag')
+</script>
