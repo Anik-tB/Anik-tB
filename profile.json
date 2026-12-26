@@ -1,0 +1,35 @@
+{
+  "user": "Anik-tB",
+  "name": "Md Abu Sayum Anik",
+  "about": ["Software engineer in Dhaka. I build full-stack and mobile apps,", "and hunt bugs in open source."],
+  "footer": "I study Computer Science & Engineering at United International University.",
+  "links": [
+    {"text": "Portfolio", "url": "https://portfolio-seven-pi-ds92cfkdh6.vercel.app/", "colour": "#ffd23f"},
+    {"text": "LinkedIn", "url": "https://www.linkedin.com/in/md-abu-sayum-anik-2a431b295/", "colour": "#5cc8ff"},
+    {"text": "Email", "url": "mailto:mdabusayumanik123@gmail.com", "colour": "#ff8fa3"},
+    {"text": "Codeforces", "url": "https://codeforces.com/profile/aDistraction-null", "colour": "#2ce5a7"}
+  ],
+  "covers": [
+    {"repo": "GENO_NEXUS", "name": "GenoNexus", "image": "genonexus.webp", "tech": "Next.js, TypeScript, FastAPI, scikit-learn, PostgreSQL", "demo": "https://youtu.be/xAJA6PNAf9w"},
+    {"repo": "FinalBTG", "name": "Beyond The Galaxy", "image": "beyond-the-galaxy.webp", "tech": "Java, JavaFX, FXGL, Maven"},
+    {"repo": "space-login", "name": "SafeSpace", "image": "safespace.webp", "tech": "PHP, MySQL, Node.js, Leaflet, Firebase", "demo": "https://youtu.be/4q2guKDmXN0"},
+    {"repo": "IISWPS-main", "name": "IISWPS", "image": "iiswps.webp", "tech": "FastAPI, scikit-learn, React"}
+  ],
+  "names": {
+    "Ai_Blackbox": "AI Black Box Debugger", "PersonalGPT-IDE": "PersonalGPT IDE", "anik-ai": "Anik AI", "pc-assistant": "PC Assistant",
+    "omarchy-anik-theme": "Anik theme",
+    "radix-ui/primitives": "Radix UI", "react-hook-form/react-hook-form": "React Hook Form", "usememos/memos": "Memos"
+  },
+  "hide": ["Anik-tB", "portfolio", "omarchy-dotfiles", "omarchy-obsidian-moss-theme", "notetaker", "smart-routine"],
+  "awards": [
+    {"metal": "gold", "place": "1st place", "name": "Beyond The Galaxy", "where": "AOOP showcase, 50+ teams"},
+    {"metal": "silver", "place": "1st runner-up", "name": "GenoNexus", "where": "UIU Software Engineering"},
+    {"metal": "silver", "place": "1st runner-up", "name": "Brainwave", "where": "Microcontroller Hackathon"},
+    {"metal": "bronze", "place": "Scholarship", "name": "Academic merit", "where": "United International University"}
+  ],
+  "inventory": {
+    "Languages": [["TS", "TypeScript", "#3178c6"], ["JS", "JavaScript", "#f7df1e"], ["Py", "Python", "#3f7fb5"], ["Jv", "Java", "#ed8b00"], ["Da", "Dart", "#0fa5d8"], ["Kt", "Kotlin", "#7f52ff"], ["C++", "C++", "#00599c"], ["PHP", "PHP", "#777bb4"]],
+    "Frameworks": [["Nx", "Next.js", "#2b2b38"], ["Re", "React", "#61dafb"], ["Tw", "Tailwind", "#22c1dc"], ["Vi", "Vite", "#8f6bff"], ["Fl", "Flutter", "#2f9bea"], ["No", "Node.js", "#4da34f"], ["Ex", "Express", "#6a6a7c"], ["Fa", "FastAPI", "#0a9c88"]],
+    "Data and tools": [["Pg", "PostgreSQL", "#4169e1"], ["My", "MySQL", "#4479a1"], ["Su", "Supabase", "#3fcf8e"], ["Fb", "Firebase", "#ff7a1a"], ["Do", "Docker", "#2496ed"], ["Git", "Git", "#f05032"], ["Ar", "Arch Linux", "#1793d1"]]
+  }
+}

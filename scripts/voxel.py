@@ -19,6 +19,10 @@ def tone(h, k):
     return "#%02x%02x%02x" % tuple(round(c + (g - c) * abs(k)) for c, g in zip(rgb(h), goal))
 
 
+def blend(a, b, t):
+    return "#%02x%02x%02x" % tuple(round(x + (y - x) * t) for x, y in zip(rgb(a), rgb(b)))
+
+
 def outline(triangles):
     """The edge loops around triangles, each three points in the same direction"""
     edges = set()
@@ -81,8 +85,9 @@ class Model:
         out.cubes = {(y, x, z): c for (x, y, z), c in self.cubes.items()}
         return out
 
-    def svg(self, a, ox=0, oy=0, line=5, flat=None):
-        """The model with cubes a wide, its point 0, 0, 0 at ox, oy"""
+    def svg(self, a, ox=0, oy=0, line=5, flat=None, tint=None):
+        """The model with cubes a wide, its point 0, 0, 0 at ox, oy. A tint is a
+        colour and how much of it to mix in, for the night and for things far away."""
         near = {}
         for (x, y, z), colour in self.cubes.items():
             depth = x + y + z
@@ -111,8 +116,9 @@ class Model:
             return f'<path d="{shape}" fill="{flat}"/>'
         by_colour = {}
         for _, colour, tri in near.values():
-            by_colour.setdefault(colour, []).append(tri)
-        edge = f'<path d="{shape}" fill="{INK}" stroke="{INK}" stroke-width="{line * 2}" stroke-linejoin="round"/>' if line else ""
+            by_colour.setdefault(blend(colour, *tint) if tint else colour, []).append(tri)
+        ink = blend(INK, *tint) if tint else INK
+        edge = f'<path d="{shape}" fill="{ink}" stroke="{ink}" stroke-width="{line * 2}" stroke-linejoin="round"/>' if line else ""
         return edge + "".join(f'<path d="{path(t)}" fill="{c}" stroke="{c}" stroke-width=".6"/>' for c, t in by_colour.items())
 
 
@@ -138,7 +144,7 @@ def hero():
     return m
 
 
-def beetle(shell="#7a3cff", spot="#ffd23f"):
+def beetle(shell="#7a3cff", spot="#ffd23f", kind=None):
     """A big bug, facing right. Turn it to make it face the hero."""
     m = Model()
     for i, x in enumerate((6, 12, 18)):
@@ -160,17 +166,11 @@ def beetle(shell="#7a3cff", spot="#ffd23f"):
     m.box(27, 7, 3, 3, 2, 2, HAIR).box(27, 11, 3, 3, 2, 2, HAIR)
     for y in (6, 13):
         m.box(24, y, 12, 1, 1, 4, INK).box(25, y, 15, 3, 1, 1, INK).box(27, y, 15, 2, 1, 2, COAT)
-    return m
-
-
-def gem(colour=MINT):
-    m = Model()
-    for z, r in enumerate((0, 1, 2, 2, 1, 0)):
-        c = tone(colour, 0.35) if z > 2 else colour
-        for x in range(-r, r + 1):
-            for y in range(-r, r + 1):
-                if abs(x) + abs(y) <= r:
-                    m.cubes[2 + x, 2 + y, z] = c
+    if kind == "horn":
+        m.box(24, 9, 11, 3, 3, 4, HAIR).box(26, 9, 14, 3, 3, 3, HAIR).box(28, 10, 16, 2, 1, 4, HAIR)
+    if kind == "spikes":
+        for x, z in ((3, 14), (8, 16), (13, 16), (18, 13)):
+            m.box(x, 8, z - 1, 3, 4, 2, HAIR).box(x + 1, 9, z + 1, 1, 2, 3, HAIR)
     return m
 
 
@@ -215,13 +215,25 @@ def tower(wall="#f7f4ff", roof=COAT):
 
 def cup(metal):
     """A trophy"""
-    m = Model().box(1, 1, 0, 7, 7, 2, "#4a3a80").box(3, 3, 2, 3, 3, 3, metal)
-    m.box(2, 2, 5, 5, 5, 2, metal).box(1, 1, 7, 7, 7, 5, metal).box(2, 2, 11, 5, 5, 1, tone(metal, -0.35))
-    m.box(4, 9, 8, 1, 1, 3, metal).box(4, 8, 8, 1, 1, 1, metal).box(4, 8, 10, 1, 1, 1, metal)
-    m.box(4, -1, 8, 1, 1, 3, metal).box(4, 8, 7, 1, 1, 1, metal)
-    return m.box(8, 3, 8, 1, 3, 3, HAIR)
+    m = Model().box(1, 1, 0, 9, 9, 2, "#4a3a80").box(3, 3, 2, 5, 5, 1, metal).box(4, 4, 3, 3, 3, 3, metal)
+    for z, r in ((6, 2), (7, 3), (8, 4), (9, 4), (10, 4), (11, 4), (12, 4), (13, 4)):
+        for x in range(-r, r + 1):
+            for y in range(-r, r + 1):
+                if abs(x) + abs(y) < 2 * r and not (z == 13 and max(abs(x), abs(y)) < r):
+                    m.cubes[5 + x, 5 + y, z] = tone(metal, -0.35) if z == 12 and max(abs(x), abs(y)) < r else metal
+    # the handles, to the left and right as seen on the screen
+    for s in (1, -1):
+        for out, z in ((4, 12), (5, 12), (6, 12), (6, 11), (6, 10), (6, 9), (5, 8), (4, 8)):
+            m.cubes[5 + s * out, 5 - s * out, z] = metal
+    return m
 
 
 def cloud():
     m = Model().box(0, 2, 0, 16, 6, 3, "#ffffff").box(3, 1, 0, 9, 8, 3, "#ffffff").box(4, 3, 3, 7, 4, 2, "#ffffff")
     return m
+
+
+def ship():
+    m = Model().box(1, 1, 0, 12, 5, 2, "#8a5a3c").box(0, 0, 2, 15, 7, 2, "#b87842").box(2, 1, 3, 11, 5, 1, "#e0a868")
+    m.box(7, 3, 4, 1, 1, 13, "#6b4630").box(8, 0, 7, 1, 7, 8, "#ffffff").box(8, 2, 9, 1, 3, 3, COAT)
+    return m.box(5, 3, 16, 2, 1, 2, TRIM)
