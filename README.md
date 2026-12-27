@@ -19,9 +19,9 @@
 
 | World | Bugs defeated | Latest |
 | :-- | :-- | :-- |
-| [**kitty**](https://github.com/kovidgoyal/kitty) | [5](https://github.com/kovidgoyal/kitty/pulls?q=is%3Apr+author%3AAnik-tB+is%3Amerged) | [themes and choose-fonts kittens: Fix page down sometimes jumping to the start of the list](https://github.com/kovidgoyal/kitty/pull/11240) |
+| [**kitty**](https://github.com/kovidgoyal/kitty) | [6](https://github.com/kovidgoyal/kitty/pulls?q=is%3Apr+author%3AAnik-tB+is%3Amerged) | [pager kitten: Fix searches not going to blank lines](https://github.com/kovidgoyal/kitty/pull/11243) |
+| [**fastfetch**](https://github.com/fastfetch-cli/fastfetch) | [4](https://github.com/fastfetch-cli/fastfetch/pulls?q=is%3Apr+author%3AAnik-tB+is%3Amerged) | [JsonConfig: validates more numeric options](https://github.com/fastfetch-cli/fastfetch/pull/2887) |
 | [**Radix UI**](https://github.com/radix-ui/primitives) | [4](https://github.com/radix-ui/primitives/pulls?q=is%3Apr+author%3AAnik-tB+is%3Amerged) | [slider: Only slide with the main mouse button](https://github.com/radix-ui/primitives/pull/4453) |
-| [**fastfetch**](https://github.com/fastfetch-cli/fastfetch) | [3](https://github.com/fastfetch-cli/fastfetch/pulls?q=is%3Apr+author%3AAnik-tB+is%3Amerged) | [Display: validates width options](https://github.com/fastfetch-cli/fastfetch/pull/2886) |
 | [**sway**](https://github.com/swaywm/sway) | [3](https://github.com/swaywm/sway/pulls?q=is%3Apr+author%3AAnik-tB+is%3Amerged) | [swaybar: exit when processing the tray's D-Bus connection fails](https://github.com/swaywm/sway/pull/9558) |
 | [**devdocs**](https://github.com/freeCodeCamp/devdocs) | [2](https://github.com/freeCodeCamp/devdocs/pulls?q=is%3Apr+author%3AAnik-tB+is%3Amerged) | [Let shift + space type a space in form fields](https://github.com/freeCodeCamp/devdocs/pull/2833) |
 | [**go-github**](https://github.com/google/go-github) | [2](https://github.com/google/go-github/pulls?q=is%3Apr+author%3AAnik-tB+is%3Amerged) | [fix: Accept 202 responses when redelivering hook deliveries](https://github.com/google/go-github/pull/4885) |
