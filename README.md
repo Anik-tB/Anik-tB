@@ -28,6 +28,7 @@
 | [**Memos**](https://github.com/usememos/memos) | [2](https://github.com/usememos/memos/pulls?q=is%3Apr+author%3AAnik-tB+is%3Amerged) | [fix(linkmeta): ignore JSON-LD list entries in link previews](https://github.com/usememos/memos/pull/6922) |
 | [**React Hook Form**](https://github.com/react-hook-form/react-hook-form) | [2](https://github.com/react-hook-form/react-hook-form/pulls?q=is%3Apr+author%3AAnik-tB+is%3Amerged) | [fix(devtools): show the names of selected files](https://github.com/react-hook-form/react-hook-form/pull/14241) |
 | [**fiber**](https://github.com/gofiber/fiber) | [1](https://github.com/gofiber/fiber/pulls?q=is%3Apr+author%3AAnik-tB+is%3Amerged) | [bug: let Listen serve on a Linux abstract unix socket](https://github.com/gofiber/fiber/pull/5159) |
+| [**json**](https://github.com/nlohmann/json) | [1](https://github.com/nlohmann/json/pulls?q=is%3Apr+author%3AAnik-tB+is%3Amerged) | [Support ordered_json and binary values in the GDB pretty printer](https://github.com/nlohmann/json/pull/6312) |
 | [**rofi**](https://github.com/davatorium/rofi) | [1](https://github.com/davatorium/rofi/pulls?q=is%3Apr+author%3AAnik-tB+is%3Amerged) | [[SSH] Fix deleting entries from the history](https://github.com/davatorium/rofi/pull/2382) |
 | [**valkey**](https://github.com/valkey-io/valkey) | [1](https://github.com/valkey-io/valkey/pulls?q=is%3Apr+author%3AAnik-tB+is%3Amerged) | [Count every command of a sequence in valkey-benchmark --rps](https://github.com/valkey-io/valkey/pull/6211) |
 
