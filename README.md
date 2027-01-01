@@ -19,8 +19,8 @@
 
 | World | Bugs defeated | Latest |
 | :-- | :-- | :-- |
+| [**kitty**](https://github.com/kovidgoyal/kitty) | [8](https://github.com/kovidgoyal/kitty/pulls?q=is%3Apr+author%3AAnik-tB+is%3Amerged) | [Readline: Fix drawing of wrapped text in kittens that clear the screen](https://github.com/kovidgoyal/kitty/pull/11304) |
 | [**devdocs**](https://github.com/freeCodeCamp/devdocs) | [6](https://github.com/freeCodeCamp/devdocs/pulls?q=is%3Apr+author%3AAnik-tB+is%3Amerged) | [Fix how long the tips and the updates stay up](https://github.com/freeCodeCamp/devdocs/pull/2849) |
-| [**kitty**](https://github.com/kovidgoyal/kitty) | [6](https://github.com/kovidgoyal/kitty/pulls?q=is%3Apr+author%3AAnik-tB+is%3Amerged) | [pager kitten: Fix searches not going to blank lines](https://github.com/kovidgoyal/kitty/pull/11243) |
 | [**fastfetch**](https://github.com/fastfetch-cli/fastfetch) | [5](https://github.com/fastfetch-cli/fastfetch/pulls?q=is%3Apr+author%3AAnik-tB+is%3Amerged) | [Font (Linux): fixes missing Qt font with old versions of qt5ct](https://github.com/fastfetch-cli/fastfetch/pull/2945) |
 | [**go-github**](https://github.com/google/go-github) | [4](https://github.com/google/go-github/pulls?q=is%3Apr+author%3AAnik-tB+is%3Amerged) | [feat: Add Committer filter to CommitsListOptions](https://github.com/google/go-github/pull/4943) |
 | [**Radix UI**](https://github.com/radix-ui/primitives) | [4](https://github.com/radix-ui/primitives/pulls?q=is%3Apr+author%3AAnik-tB+is%3Amerged) | [slider: Only slide with the main mouse button](https://github.com/radix-ui/primitives/pull/4453) |
@@ -31,6 +31,7 @@
 | [**lighthouse**](https://github.com/GoogleChrome/lighthouse) | [2](https://github.com/GoogleChrome/lighthouse/pulls?q=is%3Apr+author%3AAnik-tB+is%3Amerged) | [core(url-utils): treat all loopback addresses as localhost](https://github.com/GoogleChrome/lighthouse/pull/17766) |
 | [**Memos**](https://github.com/usememos/memos) | [2](https://github.com/usememos/memos/pulls?q=is%3Apr+author%3AAnik-tB+is%3Amerged) | [fix(linkmeta): ignore JSON-LD list entries in link previews](https://github.com/usememos/memos/pull/6922) |
 | [**React Hook Form**](https://github.com/react-hook-form/react-hook-form) | [2](https://github.com/react-hook-form/react-hook-form/pulls?q=is%3Apr+author%3AAnik-tB+is%3Amerged) | [fix(devtools): show the names of selected files](https://github.com/react-hook-form/react-hook-form/pull/14241) |
+| [**chroma**](https://github.com/alecthomas/chroma) | [1](https://github.com/alecthomas/chroma/pulls?q=is%3Apr+author%3AAnik-tB+is%3Amerged) | [fix(lexers): lex nested Nim comments, R's . and _, and Crystal ? and %q](https://github.com/alecthomas/chroma/pull/1947) |
 | [**json**](https://github.com/nlohmann/json) | [1](https://github.com/nlohmann/json/pulls?q=is%3Apr+author%3AAnik-tB+is%3Amerged) | [Support ordered_json and binary values in the GDB pretty printer](https://github.com/nlohmann/json/pull/6312) |
 | [**mantine**](https://github.com/mantinedev/mantine) | [1](https://github.com/mantinedev/mantine/pulls?q=is%3Apr+author%3AAnik-tB+is%3Amerged) | [[@mantine/hooks] use-fullscreen: Reset state when fullscreen element is removed](https://github.com/mantinedev/mantine/pull/9701) |
 | [**puppeteer**](https://github.com/puppeteer/puppeteer) | [1](https://github.com/puppeteer/puppeteer/pulls?q=is%3Apr+author%3AAnik-tB+is%3Amerged) | [fix(bidi): do not modify the userAgentMetadata passed to page.setUserAgent()](https://github.com/puppeteer/puppeteer/pull/16065) |
